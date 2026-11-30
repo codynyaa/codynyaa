@@ -8,3 +8,4 @@
 <p align=center>    
 <p align=center>⠀　　 ${\textsf{\color{#b78f78}ᛝ}}$　　 ${\textsf{\color{#bc2d0d}13-15}}$ ${\textsf{\color{#442411}𓏵}}$   ${\textsf{\color{#d96110}18+ iwcuf}}$　 ${\textsf{\color{#b78f78}₊  ◞}}$
 <p align=center>　    ${\textsf{\color{#e9b12f}˙　　˳　　⁺　　you should like, totally bmf}}$
+<p align=right>  <img width="150" height="100" alt="Screenshot (129)" src="https://github.com/user-attachments/assets/264652ef-1071-40b9-aff7-f6cf6c6a8d42" />
